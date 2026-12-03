@@ -180,18 +180,7 @@
         "模仿学习",
         "鲁棒条件编码"
       ],
-      "link": "https://sjyiii123-creator.github.io/"
-    },
-    {
-      "title": "多模态内容审核平台",
-      "desc": "融合文本、图像与音视频特征的违规内容识别系统，覆盖 30+ 风险类别，人工复审工作量下降 45%。",
-      "image": "assets/projects/p3.svg",
-      "tags": [
-        "多模态",
-        "计算机视觉",
-        "NLP"
-      ],
-      "link": ""
+      "link": "https://github.com/13547264132135/RFM-LADS"
     },
     {
       "title": "搜索语义排序优化",
@@ -231,5 +220,5 @@
     "location": "辽宁-大连"
   },
   "footer": "© 2026 李正淼 · 用心写代码，用算法创造价值。 · LEGO-style Resume by MozzieLee",
-  "_updatedAt": 1796276249404
+  "_updatedAt": 1796276261950
 }
