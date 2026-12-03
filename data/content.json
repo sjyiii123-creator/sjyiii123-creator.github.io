@@ -172,15 +172,15 @@
       "link": "https://github.com/sjyiii123-creator/tianjianzhijian2026"
     },
     {
-      "title": "",
-      "desc": "多路召回 + 精排融合的推荐架构，引入实时特征与用户兴趣标签体系，核心场景 CTR 相对提升 18%。",
+      "title": "具身智能低维状态输入的 Diffusion Policy轻量级鲁棒性研究",
+      "desc": "机器人当前的观测状态（如关节角度、物体位姿）直接作为条件（global_cond）输入 U-Net 去噪网络来预测动作序列。如果训练数据少，模型很容易对观测值过拟合——闭环执行时状态稍有偏差，去噪预测的动作就会跑偏并引发误差累积。极度轻量且正交：只加了一个线性层和一个辅助 Loss，几乎不增加训练和推理算力开销，理论上很容易迁移到其他以状态向量为条件的扩散策略变体中。利用“局部扰动不变性”为稀疏的状态空间做了隐式的数据增强与流形平滑，思路清晰。",
       "image": "assets/projects/p2.svg",
       "tags": [
         "推荐系统",
         "实时计算",
         "A/B 实验"
       ],
-      "link": ""
+      "link": "https://sjyiii123-creator.github.io/"
     },
     {
       "title": "多模态内容审核平台",
@@ -231,5 +231,5 @@
     "location": "辽宁-大连"
   },
   "footer": "© 2026 李正淼 · 用心写代码，用算法创造价值。 · LEGO-style Resume by MozzieLee",
-  "_updatedAt": 1795233522130
+  "_updatedAt": 1796276222873
 }
