@@ -181,17 +181,6 @@
         "鲁棒条件编码"
       ],
       "link": "https://github.com/13547264132135/RFM-LADS"
-    },
-    {
-      "title": "搜索语义排序优化",
-      "desc": "基于预训练语言模型的搜索排序方案，结合语义匹配与个性化特征，搜索成功率相对提升 15%。",
-      "image": "assets/projects/p4.svg",
-      "tags": [
-        "搜索",
-        "排序学习",
-        "BERT"
-      ],
-      "link": ""
     }
   ],
   "education": [
@@ -220,5 +209,5 @@
     "location": "辽宁-大连"
   },
   "footer": "© 2026 李正淼 · 用心写代码，用算法创造价值。 · LEGO-style Resume by MozzieLee",
-  "_updatedAt": 1796276261950
+  "_updatedAt": 1796276265100
 }
