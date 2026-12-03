@@ -183,8 +183,8 @@
       "link": "https://github.com/13547264132135/RFM-LADS"
     },
     {
-      "title": "新项目",
-      "desc": "",
+      "title": "RFM-LADS：面向少样本扩散策略的损失感知鲁棒条件编码",
+      "desc": "z",
       "image": "assets/projects/p1.svg",
       "tags": [],
       "link": ""
@@ -216,5 +216,5 @@
     "location": "辽宁-大连"
   },
   "footer": "© 2026 李正淼 · 用心写代码，用算法创造价值。 · LEGO-style Resume by MozzieLee",
-  "_updatedAt": 1796276535468
+  "_updatedAt": 1796276541173
 }
